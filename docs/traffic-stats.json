@@ -1583,6 +1583,16 @@
           "uniques": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
     }
   ],
   "paths": [
@@ -2278,6 +2288,17 @@
     },
     {
       "date": "2026-12-23",
+      "pages": [
+        {
+          "path": "/NYBaywatch/CorvusCapture",
+          "title": "Overview",
+          "count": 2,
+          "uniques": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "pages": [
         {
           "path": "/NYBaywatch/CorvusCapture",
@@ -4337,6 +4358,28 @@
     },
     {
       "date": "2026-12-23",
+      "releases": [
+        {
+          "tag_name": "v0.1.0",
+          "published_at": "2026-09-03T16:34:13Z",
+          "assets": [
+            {
+              "name": "CorvusCapture.exe",
+              "download_count": 9,
+              "size": 1196696
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "download_count": 0,
+              "size": 84
+            }
+          ]
+        }
+      ],
+      "total_downloads": 9
+    },
+    {
+      "date": "2026-12-24",
       "releases": [
         {
           "tag_name": "v0.1.0",
